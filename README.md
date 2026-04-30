@@ -24,20 +24,20 @@ O conteúdo é progressivo — **comece pelo módulo 01 e avance na ordem**. Cad
 
 | # | Módulo | Conceitos-chave |
 |---|--------|----------------|
-| 01 | [Classes e Objetos](classes_e_objetos_01/) | `class`, `new`, atributos, métodos, construtores |
-| 02 | [Encapsulamento](02-encapsulamento/) | `private/public/protected`, getters, setters |
-| 03 | [Herança](03-heranca/) | `extends`, reuso de código, `super` |
-| 04 | [Polimorfismo](04-polimorfismo/) | `@Override`, sobrecarga, upcasting |
-| 05 | [Interfaces](05-interfaces/) | `interface`, `implements`, contratos |
-| 06 | [Classes Abstratas](06-classes-abstratas/) | `abstract`, métodos abstratos vs concretos |
-| 07 | [Projeto Prático](07-projeto-pratico/) | Sistema completo integrando todos os conceitos |
+| 01 | [Classes e Objetos](src/A1_classes_e_objetos_01) | `class`, `new`, atributos, métodos, construtores |
+| 02 | [Encapsulamento](src/A2_encapsulamento_02) | `private/public/protected`, getters, setters |
+| 03 | [Herança](src/A3_heranca_03) | `extends`, reuso de código, `super` |
+| 04 | [Polimorfismo](src/A4_polimorfismo_04) | `@Override`, sobrecarga, upcasting |
+| 05 | [Interfaces](src/A5_interfaces_05) | `interface`, `implements`, contratos |
+| 06 | [Classes Abstratas](src/A6_classes_abstratas_06) | `abstract`, métodos abstratos vs concretos |
+| 07 | [Projeto Prático](src/A7_projeto_pratico_07) | Sistema completo integrando todos os conceitos |
 
 ---
 
 ## 🛠️ Como Executar os Exemplos
 
 ### Pré-requisitos
-- Java JDK 11 ou superior instalado
+- Java JDK 21 ou superior instalado
 - Um editor de código (VS Code, IntelliJ, Eclipse)
 
 ### Compilando e rodando
