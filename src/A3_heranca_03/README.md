@@ -86,4 +86,4 @@ java Main
 3. Experimente chamar `super.fazerSom()` dentro de uma subclasse — o que acontece?
 
 ---
-⬅️ [Encapsulamento](../02-encapsulamento/) | ➡️ [Próximo: Polimorfismo](../04-polimorfismo/)
+⬅️ [Encapsulamento](../A2_encapsulamento_02/) | ➡️ [Próximo: Polimorfismo](../A4_polimorfismo_04/)

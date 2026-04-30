@@ -65,4 +65,4 @@ java Main
 3. Crie uma classe `Aluno` encapsulada com `nome`, `matricula` e `mediaFinal`. O setter da média deve aceitar apenas valores entre 0 e 10.
 
 ---
-⬅️ [Classes e Objetos](../classes_e_objetos_01/) | ➡️ [Próximo: Herança](../03-heranca/)
+⬅️ [Classes e Objetos](../A1_classes_e_objetos_01/) | ➡️ [Próximo: Herança](../A3_heranca_03/)

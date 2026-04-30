@@ -63,4 +63,4 @@ java Main
 3. Crie uma interface `Autenticavel` com `autenticar(String senha)` e implemente numa classe `ContaOnline`.
 
 ---
-⬅️ [Polimorfismo](../04-polimorfismo/) | ➡️ [Próximo: Classes Abstratas](../06-classes-abstratas/)
+⬅️ [Polimorfismo](../A4_polimorfismo_04/) | ➡️ [Próximo: Classes Abstratas](../A6_classes_abstratas_06)

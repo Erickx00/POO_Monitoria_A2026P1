@@ -63,4 +63,4 @@ java Main
 3. O que acontece se você tentar instanciar `Veiculo` diretamente? Tente e observe o erro.
 
 ---
-⬅️ [Interfaces](../05-interfaces/) | ➡️ [Próximo: Projeto Prático](../07-projeto-pratico/)
+⬅️ [Interfaces](../A5_interfaces_05) | ➡️ [Próximo: Projeto Prático](../A7_projeto_pratico_07)

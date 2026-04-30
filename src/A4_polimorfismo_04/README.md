@@ -65,4 +65,4 @@ java Main
 3. Crie um array de `Forma[]` com diferentes figuras e itere chamando `calcularArea()` em cada uma.
 
 ---
-⬅️ [Herança](../03-heranca/) | ➡️ [Próximo: Interfaces](../05-interfaces/)
+⬅️ [Herança](../A3_heranca_03/) | ➡️ [Próximo: Interfaces](../A5_interfaces_05/)
