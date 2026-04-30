@@ -37,7 +37,7 @@ O conteúdo é progressivo — **comece pelo módulo 01 e avance na ordem**. Cad
 ## 🛠️ Como Executar os Exemplos
 
 ### Pré-requisitos
-- Java JDK 11 ou superior instalado
+- Java JDK 21 ou superior instalado
 - Um editor de código (VS Code, IntelliJ, Eclipse)
 
 ### Compilando e rodando
